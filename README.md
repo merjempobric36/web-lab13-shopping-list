@@ -9,7 +9,7 @@ Recipes come from [TheMealDB](https://www.themealdb.com/) through our own endpoi
 
 ## Red run (not deployed)
 
-<paste the link of the red Actions run here>
+https://github.com/merjempobric36/web-lab13-shopping-list/actions/runs/52775974474
 
 ## Run it locally
 
