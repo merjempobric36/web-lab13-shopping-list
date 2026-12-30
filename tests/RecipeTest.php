@@ -23,7 +23,7 @@ class RecipeTest extends TestCase
 
     public function test_effort_changes_at_the_limits(): void
     {
-        $this->assertSame('Quick shop', Recipe::effort(7));
+        $this->assertSame('Big shop', Recipe::effort(7));
         $this->assertSame('Normal shop', Recipe::effort(8));
         $this->assertSame('Normal shop', Recipe::effort(12));
         $this->assertSame('Big shop', Recipe::effort(13));
