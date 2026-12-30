@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/merjempobric36/web-lab13-shopping-list/actions/workflows/ci.yml/badge.svg)](https://github.com/merjempobric36/web-lab13-shopping-list/actions/workflows/ci.yml)
 
-**Live:** https://<your-app>.up.railway.app
+**Live:** https://web-lab13-shopping-list-production.up.railway.app
 
 Search a dish, tick the ingredients you already have, and get the list of what you still need to buy.
 Recipes come from [TheMealDB](https://www.themealdb.com/) through our own endpoint `api/recipes.php?dish=chicken`.
